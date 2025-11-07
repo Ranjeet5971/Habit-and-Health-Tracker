@@ -4,7 +4,7 @@ if (dateEl) {
   const today = new Date();
   const options = {
     weekday: "long",
-    year: "numeric",
+    year: "numeric", 
     month: "long",
     day: "numeric",
   };
